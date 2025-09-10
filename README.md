@@ -1,2 +1,2 @@
-# MCSRCNLeaderBoard-MiniProgram
-排行榜小程序端
+# 我的世界速通中国排行榜小程序端
+QQ+微信小程序端
